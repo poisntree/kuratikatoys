@@ -1,0 +1,6 @@
+Referenced assets: 133
+Copied from local assets: 0
+Copied from running site: 133
+Missing assets: 0
+
+All referenced local assets were copied.

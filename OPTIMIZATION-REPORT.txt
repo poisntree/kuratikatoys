@@ -1,0 +1,143 @@
+Kuratika Netlify asset optimization report
+Converted raster images: 93
+Renamed SVG image files: 37
+Unrecognized retained files: 0
+Maximum image dimension: 1600px
+WebP quality: 84
+Original raster bytes: 94033387
+Optimized raster bytes: 13456458
+Saved bytes: 80576929 (85.7%)
+
+source -> optimized | original bytes -> optimized bytes | original dimensions
+kuratika-alin-front-real_bc2b8ff7.png -> kuratika-alin-front-real_bc2b8ff7.webp | 275862 -> 126628 | 1280x1920
+kuratika-alin-side-final_68464b17.png -> kuratika-alin-side-final_68464b17.webp | 216174 -> 97402 | 1280x1920
+kuratika-arin-back-final_645d1f24.png -> kuratika-arin-back-final_645d1f24.webp | 243546 -> 109502 | 1280x1920
+kuratika-arin-front-real_9ff4bcd5.png -> kuratika-arin-front-real_9ff4bcd5.webp | 236430 -> 106716 | 1280x1920
+kuratika-arin-side-final_09fd66e1.png -> kuratika-arin-side-final_09fd66e1.webp | 199994 -> 82080 | 1280x1920
+kuratika-arzu-front-real_a48892cb.png -> kuratika-arzu-front-real_a48892cb.webp | 283252 -> 131714 | 1280x1920
+kuratika-arzu-side-final_d5124dc2.png -> kuratika-arzu-side-final_d5124dc2.webp | 198294 -> 88868 | 1280x1920
+kuratika-candy-jar_647656b9_634b8797.jpg -> kuratika-candy-jar_647656b9_634b8797.webp | 320250 -> 161856 | 1536x1920
+kuratika-collection-ada-front-final_6b799283.png -> kuratika-collection-ada-front-final_6b799283.webp | 306882 -> 146292 | 1280x1920
+kuratika-collection-ada-side-final_8e55e0e1.png -> kuratika-collection-ada-side-final_8e55e0e1.webp | 237084 -> 105122 | 1280x1920
+kuratika-collection-beren-front-final_58fad26b.png -> kuratika-collection-beren-front-final_58fad26b.webp | 436900 -> 205832 | 1280x1920
+kuratika-collection-beren-side-final_e06e5109.png -> kuratika-collection-beren-side-final_e06e5109.webp | 283684 -> 134574 | 1280x1920
+kuratika-collection-derya-front-final_8ba5801b.png -> kuratika-collection-derya-front-final_8ba5801b.webp | 354828 -> 171618 | 1280x1920
+kuratika-collection-derya-side-final_28a64c28.png -> kuratika-collection-derya-side-final_28a64c28.webp | 235978 -> 116390 | 1280x1920
+kuratika-collection-elif-front-final_f885a56f.png -> kuratika-collection-elif-front-final_f885a56f.webp | 308724 -> 144636 | 1280x1920
+kuratika-collection-elif-side-final_77f9f12c.png -> kuratika-collection-elif-side-final_77f9f12c.webp | 245162 -> 119012 | 1280x1920
+kuratika-collection-liva-back-final_3843214d.png -> kuratika-collection-liva-back-final_3843214d.webp | 306632 -> 141580 | 1280x1920
+kuratika-collection-liva-front-final_11aa72c5.png -> kuratika-collection-liva-front-final_11aa72c5.webp | 350476 -> 169670 | 1280x1920
+kuratika-collection-liva-side-final_93c5ad8a.png -> kuratika-collection-liva-side-final_93c5ad8a.webp | 241194 -> 108804 | 1280x1920
+kuratika-collection-melis-front-final_b6c7d982.png -> kuratika-collection-melis-front-final_b6c7d982.webp | 317852 -> 145540 | 1280x1920
+kuratika-collection-neva-front-final_7e8d109d.png -> kuratika-collection-neva-front-final_7e8d109d.webp | 300874 -> 139446 | 1280x1920
+kuratika-collection-neva-side-final_f2263865.png -> kuratika-collection-neva-side-final_f2263865.webp | 217816 -> 95842 | 1280x1920
+kuratika-collection-nila-front-final_d9e0f8b6.png -> kuratika-collection-nila-front-final_d9e0f8b6.webp | 337810 -> 162618 | 1280x1920
+kuratika-collection-nila-side-final_a0efe25e.png -> kuratika-collection-nila-side-final_a0efe25e.webp | 283682 -> 128764 | 1280x1920
+kuratika-collection-selin-back-final_70b62030.png -> kuratika-collection-selin-back-final_70b62030.webp | 303812 -> 142236 | 1280x1920
+kuratika-collection-selin-front-final_159a30d7.png -> kuratika-collection-selin-front-final_159a30d7.webp | 356278 -> 172526 | 1280x1920
+kuratika-collection-selin-side-final_133ac03c.png -> kuratika-collection-selin-side-final_133ac03c.webp | 319252 -> 145466 | 1280x1920
+kuratika-collection-yasemin-back-final_29ca54f8.png -> kuratika-collection-yasemin-back-final_29ca54f8.webp | 291038 -> 134106 | 1280x1920
+kuratika-collection-yasemin-front-final_04d354e1.png -> kuratika-collection-yasemin-front-final_04d354e1.webp | 334564 -> 162066 | 1280x1920
+kuratika-collection-yasemin-side-final_e38c4647.png -> kuratika-collection-yasemin-side-final_e38c4647.webp | 229952 -> 106308 | 1280x1920
+kuratika-deniz-front-real_3a276f65.png -> kuratika-deniz-front-real_3a276f65.webp | 322094 -> 147786 | 1280x1920
+kuratika-deniz-side-final_26e384e3.png -> kuratika-deniz-side-final_26e384e3.webp | 246426 -> 110000 | 1280x1920
+kuratika-doll-01-back_9ed66e4d.png -> kuratika-doll-01-back_9ed66e4d.webp | 373552 -> 165442 | 1280x1920
+kuratika-doll-01-pink-paper_00c68624.png -> kuratika-doll-01-pink-paper_00c68624.webp | 5555317 -> 153754 | 1536x2304
+kuratika-doll-01-side_470a8567.png -> kuratika-doll-01-side_470a8567.webp | 283126 -> 123118 | 1280x1920
+kuratika-doll-02-back_814d69f6.png -> kuratika-doll-02-back_814d69f6.webp | 321224 -> 144962 | 1280x1920
+kuratika-doll-02-pink-paper_2dbbbd7e.png -> kuratika-doll-02-pink-paper_2dbbbd7e.webp | 5256453 -> 148422 | 1536x2304
+kuratika-doll-02-side_bbab7ce6.png -> kuratika-doll-02-side_bbab7ce6.webp | 281300 -> 129564 | 1280x1920
+kuratika-doll-03-back_8beca08d.png -> kuratika-doll-03-back_8beca08d.webp | 348922 -> 159118 | 1280x1920
+kuratika-doll-03-pink-paper_5f58f379.png -> kuratika-doll-03-pink-paper_5f58f379.webp | 5708782 -> 168432 | 1536x2304
+kuratika-doll-03-side_a9acf350.png -> kuratika-doll-03-side_a9acf350.webp | 274606 -> 120752 | 1280x1920
+kuratika-doll-04-back_e81df490.png -> kuratika-doll-04-back_e81df490.webp | 408404 -> 195882 | 1280x1920
+kuratika-doll-04-pink-paper_bf957c6a.png -> kuratika-doll-04-pink-paper_bf957c6a.webp | 5677506 -> 176194 | 1536x2304
+kuratika-doll-04-side_cdebe86e.png -> kuratika-doll-04-side_cdebe86e.webp | 306760 -> 140598 | 1280x1920
+kuratika-doll-05-pink-paper_068985d1.png -> kuratika-doll-05-pink-paper_068985d1.webp | 5937153 -> 171460 | 1536x2304
+kuratika-doll-05-side_ff7d2ffe.png -> kuratika-doll-05-side_ff7d2ffe.webp | 299448 -> 133454 | 1280x1920
+kuratika-doll-06-back_2faf5bcd.png -> kuratika-doll-06-back_2faf5bcd.webp | 446972 -> 204964 | 1280x1920
+kuratika-doll-06-pink-paper_0868d6d1.png -> kuratika-doll-06-pink-paper_0868d6d1.webp | 5832743 -> 184912 | 1536x2304
+kuratika-doll-06-side_286e03fe.png -> kuratika-doll-06-side_286e03fe.webp | 316432 -> 141126 | 1280x1920
+kuratika-doll-07-back_69f4dd24.png -> kuratika-doll-07-back_69f4dd24.webp | 401542 -> 191052 | 1280x1920
+kuratika-doll-07-pink-paper_7a0b3575.png -> kuratika-doll-07-pink-paper_7a0b3575.webp | 5868746 -> 184862 | 1536x2304
+kuratika-doll-07-side_e576b008.png -> kuratika-doll-07-side_e576b008.webp | 302126 -> 130876 | 1280x1920
+kuratika-doll-08-pink-paper_f4fcec5e.png -> kuratika-doll-08-pink-paper_f4fcec5e.webp | 5976247 -> 183364 | 1536x2304
+kuratika-doll-08-side_79b54355.png -> kuratika-doll-08-side_79b54355.webp | 245280 -> 104880 | 1280x1920
+kuratika-doll-09-pink-paper_8ce829a3.png -> kuratika-doll-09-pink-paper_8ce829a3.webp | 6131791 -> 231154 | 1536x2304
+kuratika-doll-09-side_06d9b3f2.png -> kuratika-doll-09-side_06d9b3f2.webp | 326330 -> 148686 | 1280x1920
+kuratika-doll-10-pink-paper_002c87ca.png -> kuratika-doll-10-pink-paper_002c87ca.webp | 5705399 -> 198598 | 1536x2304
+kuratika-doll-10-side_1430fd47.png -> kuratika-doll-10-side_1430fd47.webp | 334516 -> 150124 | 1280x1920
+kuratika-ece-back-final_6ae61c5d.png -> kuratika-ece-back-final_6ae61c5d.webp | 207794 -> 83556 | 1280x1920
+kuratika-ece-front-real_590eb8e5.png -> kuratika-ece-front-real_590eb8e5.webp | 228232 -> 91644 | 1280x1920
+kuratika-ece-side-final_28341444.png -> kuratika-ece-side-final_28341444.webp | 193128 -> 79158 | 1280x1920
+kuratika-eylul-back-final_f09e01b4.png -> kuratika-eylul-back-final_f09e01b4.webp | 326828 -> 153750 | 1280x1920
+kuratika-eylul-front-real_6c3302c2.png -> kuratika-eylul-front-real_6c3302c2.webp | 310780 -> 151198 | 1280x1920
+kuratika-eylul-side-final_ed38b874.png -> kuratika-eylul-side-final_ed38b874.webp | 256022 -> 121510 | 1280x1920
+kuratika-hero-doll-source_731e04f5.png -> kuratika-hero-doll-source_731e04f5.webp | 4946682 -> 129714 | 1536x2304
+kuratika-ipek-back-final_6d34f708.png -> kuratika-ipek-back-final_6d34f708.webp | 268136 -> 116434 | 1280x1920
+kuratika-ipek-front-real_4e129d62.png -> kuratika-ipek-front-real_4e129d62.webp | 263334 -> 115638 | 1280x1920
+kuratika-ipek-side-final_b0e8c396.png -> kuratika-ipek-side-final_b0e8c396.webp | 227360 -> 100132 | 1280x1920
+kuratika-isil-front-real_23902b3c.png -> kuratika-isil-front-real_23902b3c.webp | 234314 -> 103904 | 1280x1920
+kuratika-isil-side-final_f2e6a530.png -> kuratika-isil-side-final_f2e6a530.webp | 204828 -> 84054 | 1280x1920
+kuratika-leyla-front-real_a0cc2d93.png -> kuratika-leyla-front-real_a0cc2d93.webp | 287772 -> 126186 | 1280x1920
+kuratika-leyla-side-final_1cdbaae9.png -> kuratika-leyla-side-final_1cdbaae9.webp | 215272 -> 91766 | 1280x1920
+kuratika-mavi-back-final_c21911d2.png -> kuratika-mavi-back-final_c21911d2.webp | 241232 -> 106630 | 1280x1920
+kuratika-mavi-front-real_41119f1f.png -> kuratika-mavi-front-real_41119f1f.webp | 240284 -> 106306 | 1280x1920
+kuratika-mavi-side-final_d4c40c0b.png -> kuratika-mavi-side-final_d4c40c0b.webp | 188786 -> 74552 | 1280x1920
+kuratika-naz-back-final_fa320eef.png -> kuratika-naz-back-final_fa320eef.webp | 279512 -> 128636 | 1280x1920
+kuratika-naz-front-real_4857b98a.png -> kuratika-naz-front-real_4857b98a.webp | 269196 -> 122534 | 1280x1920
+kuratika-naz-side-final_635c1921.png -> kuratika-naz-side-final_635c1921.webp | 209336 -> 94170 | 1280x1920
+kuratika-pera-front-real_64f104bf.png -> kuratika-pera-front-real_64f104bf.webp | 248286 -> 105938 | 1280x1920
+kuratika-pera-side-final_ecbf012f.png -> kuratika-pera-side-final_ecbf012f.webp | 227184 -> 96290 | 1280x1920
+kuratika-reference-boutique-wide_ebc1209a.png -> kuratika-reference-boutique-wide_ebc1209a.webp | 2596136 -> 285898 | 1536x1024
+kuratika-rose-shopfront_00d5ba20_69a4688f.jpg -> kuratika-rose-shopfront_00d5ba20_69a4688f.webp | 647518 -> 350072 | 1920x1080
+kuratika-rose-tea-set_8389a8f0_4389b2cf.jpg -> kuratika-rose-tea-set_8389a8f0_4389b2cf.webp | 293958 -> 156870 | 1536x1920
+kuratika-story-cookies_fcd615f9_7aa56fc9.jpg -> kuratika-story-cookies_fcd615f9_7aa56fc9.webp | 457860 -> 232204 | 1536x1920
+kuratika-strawberry-boutique-hero_d151985e.jpg -> kuratika-strawberry-boutique-hero_d151985e.webp | 568058 -> 269034 | 1920x1080
+kuratika-strawberry-garland_902249fa_e969d2a4.png -> kuratika-strawberry-garland_902249fa_e969d2a4.webp | 469606 -> 293230 | 1920x1280
+kuratika-strawberry-jam_5a11ecca_1f7957a1.jpg -> kuratika-strawberry-jam_5a11ecca_1f7957a1.webp | 397554 -> 203982 | 1536x1920
+kuratika-strawberry-tart_13b4ed07_e2a496a2.jpg -> kuratika-strawberry-tart_13b4ed07_e2a496a2.webp | 5157834 -> 261438 | 1664x2080
+kuratika-sude-back-final_f3fbe48c.png -> kuratika-sude-back-final_f3fbe48c.webp | 299986 -> 128344 | 1280x1920
+kuratika-sude-front-real_4e96e29e.png -> kuratika-sude-front-real_4e96e29e.webp | 300684 -> 142544 | 1280x1920
+kuratika-zeynep-back-final_c9a81abd.png -> kuratika-zeynep-back-final_c9a81abd.webp | 259122 -> 114024 | 1280x1920
+kuratika-zeynep-front-real_fb350b13.png -> kuratika-zeynep-front-real_fb350b13.webp | 249584 -> 109066 | 1280x1920
+kuratika-zeynep-side-final_c298c2a5.png -> kuratika-zeynep-side-final_c298c2a5.webp | 197716 -> 79302 | 1280x1920
+
+SVG filename updates:
+kuratika-alin-back-final_0e49d394.png -> kuratika-alin-back-final_0e49d394.svg | 499 bytes
+kuratika-arzu-back-final_eb4f9d19.png -> kuratika-arzu-back-final_eb4f9d19.svg | 499 bytes
+kuratika-collection-ada-back-final_6f78a3ca.png -> kuratika-collection-ada-back-final_6f78a3ca.svg | 499 bytes
+kuratika-collection-beren-back-final_22fa316d.png -> kuratika-collection-beren-back-final_22fa316d.svg | 499 bytes
+kuratika-collection-derya-back-final_340768ef.png -> kuratika-collection-derya-back-final_340768ef.svg | 499 bytes
+kuratika-collection-elif-back-final_67cc4886.png -> kuratika-collection-elif-back-final_67cc4886.svg | 499 bytes
+kuratika-collection-melis-back-final_df76274e.png -> kuratika-collection-melis-back-final_df76274e.svg | 499 bytes
+kuratika-collection-melis-side-final_df73d910.png -> kuratika-collection-melis-side-final_df73d910.svg | 499 bytes
+kuratika-collection-neva-back-final_0f62f9d7.png -> kuratika-collection-neva-back-final_0f62f9d7.svg | 499 bytes
+kuratika-collection-nila-back-final_ca6e8192.png -> kuratika-collection-nila-back-final_ca6e8192.svg | 499 bytes
+kuratika-defne-back-final_4f047cbd.png -> kuratika-defne-back-final_4f047cbd.svg | 499 bytes
+kuratika-defne-front-real_11fe46f2.png -> kuratika-defne-front-real_11fe46f2.svg | 499 bytes
+kuratika-defne-side-final_2970d6f2.png -> kuratika-defne-side-final_2970d6f2.svg | 499 bytes
+kuratika-deniz-back-final_6deb0213.png -> kuratika-deniz-back-final_6deb0213.svg | 499 bytes
+kuratika-doll-05-back_7cb20908.png -> kuratika-doll-05-back_7cb20908.svg | 499 bytes
+kuratika-doll-08-back_a7385c01.png -> kuratika-doll-08-back_a7385c01.svg | 499 bytes
+kuratika-doll-09-back_33afdd3c.png -> kuratika-doll-09-back_33afdd3c.svg | 499 bytes
+kuratika-doll-10-back_95172eda.png -> kuratika-doll-10-back_95172eda.svg | 499 bytes
+kuratika-inci-back-final_0ac31cc6.png -> kuratika-inci-back-final_0ac31cc6.svg | 499 bytes
+kuratika-inci-front-real_7290c13a.png -> kuratika-inci-front-real_7290c13a.svg | 499 bytes
+kuratika-inci-side-final_30a9bb5a.png -> kuratika-inci-side-final_30a9bb5a.svg | 499 bytes
+kuratika-isil-back-final_03cc98e3.png -> kuratika-isil-back-final_03cc98e3.svg | 499 bytes
+kuratika-leyla-back-final_8d06545d.png -> kuratika-leyla-back-final_8d06545d.svg | 499 bytes
+kuratika-mina-back-final_a75dcb99.png -> kuratika-mina-back-final_a75dcb99.svg | 499 bytes
+kuratika-mina-front-real_83e8dc00.png -> kuratika-mina-front-real_83e8dc00.svg | 499 bytes
+kuratika-mina-side-final_ad0ef9f8.png -> kuratika-mina-side-final_ad0ef9f8.svg | 499 bytes
+kuratika-pera-back-final_1a161643.png -> kuratika-pera-back-final_1a161643.svg | 499 bytes
+kuratika-rana-back-final_e73fe335.png -> kuratika-rana-back-final_e73fe335.svg | 499 bytes
+kuratika-rana-front-real_66134db7.png -> kuratika-rana-front-real_66134db7.svg | 499 bytes
+kuratika-rana-side-final_7b73fa6d.png -> kuratika-rana-side-final_7b73fa6d.svg | 499 bytes
+kuratika-rengin-back-final_a80e7446.png -> kuratika-rengin-back-final_a80e7446.svg | 499 bytes
+kuratika-rengin-front-real_a850042d.png -> kuratika-rengin-front-real_a850042d.svg | 499 bytes
+kuratika-rengin-side-final_65f673f7.png -> kuratika-rengin-side-final_65f673f7.svg | 499 bytes
+kuratika-sude-side-final_16efde37.png -> kuratika-sude-side-final_16efde37.svg | 499 bytes
+kuratika-vera-back-final_b21f4251.png -> kuratika-vera-back-final_b21f4251.svg | 499 bytes
+kuratika-vera-front-real_de8a43ca.png -> kuratika-vera-front-real_de8a43ca.svg | 499 bytes
+kuratika-vera-side-final_aa841869.png -> kuratika-vera-side-final_aa841869.svg | 499 bytes

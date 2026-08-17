@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <filter id="paper" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence baseFrequency="0.65" numOctaves="3" seed="8" type="fractalNoise" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="mono"/>
+      <feComponentTransfer in="mono" result="paperNoise"><feFuncA type="table" tableValues="0 0.12"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="paperNoise" mode="multiply"/>
+    </filter>
+    <pattern id="floral" width="300" height="300" patternUnits="userSpaceOnUse">
+      <rect width="300" height="300" fill="#d7c2a5"/>
+      <path d="M22 0C40 54 29 113 0 156M278 0c-19 64-7 110 22 154M0 271c52-24 96-17 137 29M300 244c-45-18-81-12-121 56" fill="none" stroke="#889072" stroke-width="2" opacity=".48"/>
+      <path d="M24 25c20 4 31 20 35 44M278 42c-23 5-34 20-35 42M61 263c21-14 46-13 65 7M237 220c-20-15-42-14-60 6" fill="none" stroke="#778265" stroke-width="3" opacity=".42"/>
+      <g opacity=".64">
+        <g transform="translate(42 67)">
+          <circle r="20" fill="#c68086" opacity=".38"/><circle r="14" fill="#b96c75" opacity=".42"/><circle r="8" fill="#dcb2a5"/><circle r="3" fill="#946366"/>
+          <ellipse rx="13" ry="5" transform="rotate(45) translate(18 8)" fill="#9eae82"/><ellipse rx="13" ry="5" transform="rotate(-38) translate(-17 9)" fill="#9eae82"/>
+        </g>
+        <g transform="translate(245 91)">
+          <circle r="18" fill="#c98083" opacity=".4"/><circle r="12" fill="#b76e73" opacity=".42"/><circle r="6" fill="#e2b5a6"/><circle r="2.5" fill="#946366"/>
+          <ellipse rx="11" ry="4" transform="rotate(38) translate(16 7)" fill="#95a07b"/><ellipse rx="11" ry="4" transform="rotate(-36) translate(-15 8)" fill="#95a07b"/>
+        </g>
+        <g transform="translate(147 245)">
+          <circle r="17" fill="#c37e80" opacity=".35"/><circle r="11" fill="#ad6971" opacity=".44"/><circle r="5" fill="#e5b9a9"/><circle r="2" fill="#8d5f62"/>
+          <ellipse rx="11" ry="4" transform="rotate(28) translate(17 4)" fill="#909c78"/><ellipse rx="11" ry="4" transform="rotate(-26) translate(-17 5)" fill="#909c78"/>
+        </g>
+      </g>
+      <path d="M0 150H300M150 0V300" stroke="#fff4df" stroke-width="1" opacity=".3"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f0dfc7" stop-opacity=".3"/><stop offset="1" stop-color="#765a47" stop-opacity=".13"/></linearGradient>
+  </defs>
+  <g filter="url(#paper)">
+    <rect width="1200" height="1200" fill="url(#floral)"/>
+    <rect width="1200" height="1200" fill="url(#fade)"/>
+  </g>
+</svg>
